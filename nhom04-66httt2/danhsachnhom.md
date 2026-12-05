@@ -11,12 +11,12 @@
 
 ## 2. Danh Sách Thành Viên
 
-| STT | Họ và Tên          | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án | Nhiệm Vụ Phân Công                         | Tỷ Lệ Đóng Góp (%) | Email            |
-| :-: | :----------------- | :----------: | :-----------: | :------------------ | :----------------------------------------- | :----------------: | :--------------- |
-|  1  | [Vi Thị Thúy Ngân] | [2451160815] |   [66HTTT2]   | Nhóm trưởng (PM)    | Tổng quan & Mục tiêu dự án                 |        100%        | a@student.edu.vn |
-|  2  | [Nguyễn Linh Chi]  | [2451160750] |   [66HTTT2]   | Thành viên (BA)     | Tuyên bố phạm vi dự án                     |        100%        | b@student.edu.vn |
-|  3  | [Đỗ Hoàng Sơn]     | [2451160820] |   [66HTTT2]   | Thành viên (Dev/QA) | Cấu trúc phân rã công việc                 |        100%        | c@student.edu.vn |
-|  4  | [Nguyễn Đức Trung] | [2251162191] |   [64HTTT1]   | Thành viên (Dev/QA) | Phân công trách nhiệm và kiểm soát phạm vi |        100%        | c@student.edu.vn |
+| STT | Họ và Tên        | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án | Nhiệm Vụ Phân Công                         | Tỷ Lệ Đóng Góp (%) | Email                      |
+| :-: | :--------------- | :----------: | :-----------: | :------------------ | :----------------------------------------- | :----------------: | :------------------------- |
+|  1  | Vi Thị Thúy Ngân |  2451160815  |    66HTTT2    | Nhóm trưởng (PM)    | Tổng quan & Mục tiêu dự án                 |        100%        | vyngan2702203@gmail.com    |
+|  2  | Nguyễn Linh Chi  |  2451160750  |    66HTTT2    | Thành viên (BA)     | Tuyên bố phạm vi dự án                     |        100%        | chinl272k6@gmail.com       |
+|  3  | Đỗ Hoàng Sơn     |  2451160820  |    66HTTT2    | Thành viên (Dev/QA) | Cấu trúc phân rã công việc                 |        100%        | nndncm@gmail.com           |
+|  4  | Trần Đức Trung   |  2251162191  |    64HTTT1    | Thành viên (Dev/QA) | Phân công trách nhiệm và kiểm soát phạm vi |        100%        | trungductran2004@gmail.com |
 
 ---
 
