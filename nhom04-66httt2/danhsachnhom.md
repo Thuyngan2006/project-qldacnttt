@@ -2,20 +2,21 @@
 
 ## 1. Thông Tin Chung
 
-- **Tên nhóm:** [Điền tên nhóm theo định dạng: `<ten-nhom>-<ten-lop>`, ví dụ: `nhom01-65cntt1`]
-- **Tên lớp học phần:** [Điền mã hoặc tên lớp học phần Quản Lý Dự Án CNTT]
-- **Tên đề tài / dự án:** [Điền tên đề tài đồ án / dự án CNTT]
-- **Giảng viên hướng dẫn:** [Điền tên giảng viên]
+- **Tên nhóm:** nhom04-66httt2
+- **Tên lớp học phần:** 66HTTT2
+- **Tên đề tài / dự án:** Xây dựng Website bán phụ kiện điện thoại online
+- **Giảng viên hướng dẫn:** TS.Đỗ Oanh Cường
 
 ---
 
 ## 2. Danh Sách Thành Viên
 
-| STT | Họ và Tên | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án | Nhiệm Vụ Phân Công | Tỷ Lệ Đóng Góp (%) | Email |
-| :-: | :--- | :-: | :-: | :--- | :--- | :-: | :--- |
-| 1 | [Nguyễn Văn A] | [20210001] | [65CNTT1] | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 100% | a@student.edu.vn |
-| 2 | [Trần Thị B] | [20210002] | [65CNTT1] | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 100% | b@student.edu.vn |
-| 3 | [Lê Văn C] | [20210003] | [65CNTT1] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
+| STT | Họ và Tên          | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án | Nhiệm Vụ Phân Công                         | Tỷ Lệ Đóng Góp (%) | Email            |
+| :-: | :----------------- | :----------: | :-----------: | :------------------ | :----------------------------------------- | :----------------: | :--------------- |
+|  1  | [Vi Thị Thúy Ngân] | [2451160815] |   [66HTTT2]   | Nhóm trưởng (PM)    | Tổng quan & Mục tiêu dự án                 |        100%        | a@student.edu.vn |
+|  2  | [Nguyễn Linh Chi]  | [2451160750] |   [66HTTT2]   | Thành viên (BA)     | Tuyên bố phạm vi dự án                     |        100%        | b@student.edu.vn |
+|  3  | [Đỗ Hoàng Sơn]     | [2451160820] |   [66HTTT2]   | Thành viên (Dev/QA) | Cấu trúc phân rã công việc                 |        100%        | c@student.edu.vn |
+|  4  | [Nguyễn Đức Trung] | [2251162191] |   [64HTTT1]   | Thành viên (Dev/QA) | Phân công trách nhiệm và kiểm soát phạm vi |        100%        | c@student.edu.vn |
 
 ---
 
@@ -43,12 +44,14 @@ Toàn bộ hồ sơ quản lý dự án và mã nguồn (nếu có) phải đư�
 ## 4. Hướng Dẫn Mở Tài Liệu Và Thực Thi Mã Nguồn (Nếu Có)
 
 ### 4.1. Công cụ và môi trường yêu cầu
+
 - Công cụ quản lý dự án: [Ví dụ: Microsoft Project, Excel, Jira, Trello, Draw.io]
 - Hệ điều hành (nếu có mã nguồn): [Ví dụ: Windows 10/11, Ubuntu 22.04]
 - Nền tảng thực thi (nếu có mã nguồn): [Ví dụ: Node.js >= 18.x, Python >= 3.10, JDK >= 17]
 - Cơ sở dữ liệu (nếu có mã nguồn): [Ví dụ: PostgreSQL 15, MySQL 8.0, MongoDB 6.0]
 
 ### 4.2. Các bước cài đặt và khởi chạy
+
 1. Bước 1: Thiết lập cấu hình môi trường (sao chép tệp cấu hình mẫu và điền tham số).
 2. Bước 2: Cài đặt các gói phụ thuộc.
 3. Bước 3: Khởi chạy ứng dụng hoặc mở tệp kế hoạch dự án tương ứng.
