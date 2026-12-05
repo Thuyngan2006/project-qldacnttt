@@ -9,7 +9,6 @@
 | **Nhóm thực hiện** | `nhom04-66httt2` (Lớp học phần: 66HTTT2) |
 | **Giảng viên hướng dẫn** | TS. Đỗ Oanh Cường |
 | **Thành viên phụ trách tài liệu** | Đỗ Hoàng Sơn (MSV: 2451160820 – Vai trò: Dev/QA) |
-| **Tài liệu căn cứ** | `02_tuyen_bo_pham_vi.md`, `danhsachnhom.md` |
 | **Trạng thái tài liệu** | Bản dự thảo v1.0 – Đồng bộ với Tuyên bố phạm vi dự án |
 
 ---
