@@ -4,7 +4,7 @@
 
 - **Tên nhóm:** nhom04-66httt2
 - **Tên lớp học phần:** 66HTTT2
-- **Tên đề tài / dự án:** Xây dựng Website bán phụ kiện điện thoại online
+- **Tên đề tài / dự án:** Xây dựng ứng dụng quản lý chi tiêu và cảnh báo vượt ngân sách cho sinh viên, đánh giá độ chính xác của các phương pháp dự báo chi tiêu đơn giản
 - **Giảng viên hướng dẫn:** TS.Đỗ Oanh Cường
 
 ---
