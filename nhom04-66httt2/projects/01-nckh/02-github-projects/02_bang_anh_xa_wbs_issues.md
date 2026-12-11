@@ -1,8 +1,3 @@
----
-
-### Tệp 2: `02_bang_anh_xa_wbs_issues.md` *(Khởi tạo khung: Đỗ Hoàng Sơn — `DoHoangSon2005`; các thành viên tự cập nhật dòng gói việc của mình)*[cite: 1, 5]
-
-```markdown
 # Bảng Ma Trận Ánh Xạ WBS Cấp 3 Sang GitHub Issues — [task02]
 
 **Thông tin quản lý tài liệu:**
