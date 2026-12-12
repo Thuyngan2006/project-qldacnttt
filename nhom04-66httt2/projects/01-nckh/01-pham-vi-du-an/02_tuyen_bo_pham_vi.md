@@ -13,7 +13,7 @@
 
 ---
 
-## 1. TỔNG QUAN TUYÊN BỐ PHẠM VI
+## 1. TỔNG QUAN TUYÊN BỐ PHẠM VY
 
 ### 1.1. Tên dự án
 **Xây dựng ứng dụng quản lý chi tiêu và cảnh báo vượt ngân sách cho sinh viên, đánh giá độ chính xác của các phương pháp dự báo chi tiêu đơn giản.**
