@@ -45,10 +45,10 @@ Toàn bộ hồ sơ quản lý dự án và mã nguồn (nếu có) phải đư�
 
 ### 4.1. Công cụ và môi trường yêu cầu
 
-- Công cụ quản lý dự án: [Ví dụ: Microsoft Project, Excel, Jira, Trello, Draw.io]
-- Hệ điều hành (nếu có mã nguồn): [Ví dụ: Windows 10/11, Ubuntu 22.04]
-- Nền tảng thực thi (nếu có mã nguồn): [Ví dụ: Node.js >= 18.x, Python >= 3.10, JDK >= 17]
-- Cơ sở dữ liệu (nếu có mã nguồn): [Ví dụ: PostgreSQL 15, MySQL 8.0, MongoDB 6.0]
+- Công cụ quản lý dự án: GitHub Issues, GitHub Projects, Visual Studio Code, draw.io
+- Hệ điều hành (nếu có mã nguồn): Windows 11 / Linux (Ubuntu)
+- Nền tảng thực thi (nếu có mã nguồn): Node.js / PHP / Python (tùy cấu trúc `src/` hiện có của nhóm)
+- Cơ sở dữ liệu (nếu có mã nguồn): MySQL / SQLite / JSON (tùy cấu hình trong thư mục `database/`)
 
 ### 4.2. Các bước cài đặt và khởi chạy
 
