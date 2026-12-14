@@ -11,6 +11,7 @@
 | **GitHub Project (Public)** | https://github.com/users/Thuyngan2006/projects/2 |
 
 ---
+## Khởi tạo khung: Đỗ Hoàng Sơn — `DoHoangSon2005`; các thành viên tự cập nhật dòng gói việc của mình [cite: 1, 5]
 
 ## 1. Quy tắc ánh xạ phạm vi
 - **100% gói công việc WBS Cấp 3 (`1.1.1` – `1.7.4`, tổng 31 gói)** thuộc phạm vi `In-Scope` được ánh xạ 1–1 sang GitHub Issues.
