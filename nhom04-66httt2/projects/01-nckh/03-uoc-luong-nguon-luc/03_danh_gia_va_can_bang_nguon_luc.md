@@ -118,7 +118,7 @@ Dựa trên bảng `Skill Matrix` và phân tích `Skill Gap` / `SPOF` tại M�
 
 ---
 
-## 5. Đánh giá tính khả thi (5 câu hỏi bắt buộc — Mục 10.4 TH3)
+## 5. Đánh giá tính khả thi
 
 ### Câu 1: Dataset có nguồn tải hợp pháp, giấy phép phù hợp không?
 - **Kết luận:** **Có — Khả thi và hợp pháp.**
@@ -151,24 +151,3 @@ Dựa trên bảng `Skill Matrix` và phân tích `Skill Gap` / `SPOF` tại M�
     1. *Về môi trường chạy thử nghiệm (`Compute`):* Nếu sử dụng Google Colab/Kaggle bị giới hạn quota phiên chạy miễn phí, chuyển ngay về chạy trực tiếp trên CPU laptop cá nhân của 4 thành viên (các thuật toán `SMA`, `WMA`, `SES` chạy cục bộ trong vài giây).
     2. *Về lưu trữ & triển khai demo (`Tooling / Hosting`):* Chạy demo trực tiếp trên môi trường cục bộ (`localhost`) hoặc dùng `GitHub Pages` cho giao diện tĩnh; sao lưu cục bộ kết hợp kho `Thuyngan2006/project-qldacnttt`.
     3. *Về dữ liệu thử nghiệm (`Data`):* Nếu dữ liệu khảo sát sinh viên thực tế bị thiếu chu kỳ liên tục hoặc không đủ độ dài chuỗi thời gian, chuyển sang bổ sung bộ dữ liệu mô phỏng có kiểm soát dựa trên đặc điểm chi tiêu sinh viên đã chuẩn hóa (`03_wbs_phan_ra_cong_viec.md`, gói `1.5.1`).
-
----
-
-## 6. Kế hoạch đồng bộ lên GitHub Projects & Kiểm soát phạm vi (Bước 5 TH3)
-
-Sau khi thống nhất phương án cân bằng tải tại tài liệu này, nhóm thực hiện đồng bộ ngược lên GitHub Projects (https://github.com/users/Thuyngan2006/projects/2) theo đúng quy định tại Mục 11 của đề bài TH3 và Mục 7 của [02_bang_uoc_luong_pert_wbs.md](./02_bang_uoc_luong_pert_wbs.md):
-
-1. **Cập nhật `Estimate` cho 100% các Issue WBS Cấp 3 (`#1` – `#31`):**
-   - Dùng giá trị `E` từ `02_bang_uoc_luong_pert_wbs.md` (bảng PERT giữ `2` chữ số thập phân; nếu trường `Estimate` trên GitHub Project dùng số nguyên giờ, áp dụng quy tắc làm tròn thống nhất của nhóm và giữ nguyên giá trị gốc trong bảng PERT).
-2. **Cập nhật `Assignee` và bình luận ghi nhận cho các gói điều chuyển đầu mối (`2026-12-14`):**
-   - `WBS 1.1.5` *(lưu ý rà soát lại số Issue giữa `#5` ở `02_bang_uoc_luong_pert_wbs.md` và `#6` ở `02_bang_anh_xa_wbs_issues.md` để đồng bộ đúng Issue)*: `DuckTrun` → `Thuyngan2006` (`E = 6.17h`).
-   - `WBS 1.3.2` (`Issue #12`): `DoHoangSon2005` → `DuckTrun` (`E = 8.17h`).
-   - `WBS 1.4.3` (`Issue #17`): `DoHoangSon2005` → `DuckTrun` (`E = 9.33h`).
-   - `WBS 1.4.4` (`Issue #18`): `DoHoangSon2005` → `DuckTrun` (`E = 8.17h`).
-   - `WBS 1.5.4` (`Issue #23`): `DuckTrun` → `DoHoangSon2005` (`E = 6.33h`).
-   - Trên mỗi Issue có thay đổi phân công hoặc lịch trình, ghi bình luận ngắn gồm đủ 4 thông tin: **(i) lý do điều chỉnh (cân bằng tải TH3), (ii) `E` trước/sau (hoặc mốc ngày trước/sau), (iii) người phụ trách mới, (iv) ngày cập nhật `2026-12-14`**.
-3. **Cập nhật `Start Date` / `Target Date` theo `Resource Leveling`:**
-   - Rà soát lại mốc ngày các gói `1.5.3` (`Issue #22`), `1.6.3` (`Issue #26`), `1.6.4` (`Issue #27`) để phản ánh vùng đệm rủi ro ($\sigma = 1.33\text{–}1.67$) mà không làm trễ mốc nghiệm thu cuối (`1.7.4` — `Issue #31`).
-4. **Hạng mục cần đồng bộ tiếp trong bộ hồ sơ TH3 (lưu ý nội bộ):**
-   - Cập nhật lại [04_checklist_kiem_tra_uoc_luong.md](./04_checklist_kiem_tra_uoc_luong.md) (xử lý phần chưa đồng bộ với số liệu mới của `01`, `02`, `03` gồm `31` gói, `228.83h`, `Available Hours = 276.00h`, dự phòng `34.32h`).
-   - Đồng bộ cột `Người phụ trách` trong [02_bang_uoc_luong_pert_wbs.md](./02_bang_uoc_luong_pert_wbs.md) và `Assignee` / `Estimate` trong [02_bang_anh_xa_wbs_issues.md](../02-github-projects/02_bang_anh_xa_wbs_issues.md) sau khi nhóm hoàn tất cập nhật trên GitHub Projects.
