@@ -50,8 +50,8 @@ nhom04-66httt2/
 - Nền tảng thực thi (nếu có mã nguồn): Node.js / PHP / Python (tùy cấu trúc `src/` hiện có của nhóm)
 - Cơ sở dữ liệu (nếu có mã nguồn): MySQL / SQLite / JSON (tùy cấu hình trong thư mục `database/`)
 
-### 4.2. Các bước cài đặt và khởi chạy
+### 4.2. Các bước xem hồ sơ dự án và khởi chạy (khi bổ sung mã nguồn)
 
-1. Bước 1: Thiết lập cấu hình môi trường (sao chép tệp cấu hình mẫu và điền tham số).
-2. Bước 2: Cài đặt các gói phụ thuộc.
-3. Bước 3: Khởi chạy ứng dụng hoặc mở tệp kế hoạch dự án tương ứng.
+1. Bước 1: Chuyển sang nhánh làm việc của nhóm (`git checkout nhom04-66httt2` và `git pull origin nhom04-66httt2`).
+2. Bước 2: Xem bộ hồ sơ quản lý dự án NCKH tại `nhom04-66httt2/projects/01-nckh/` (`01-pham-vi-du-an/`, `02-github-projects/`, `03-uoc-luong-nguon-luc/`) và theo dõi tiến độ trực tuyến tại GitHub Project (`https://github.com/users/Thuyngan2006/projects/2`).
+3. Bước 3: Khi triển khai mã nguồn ở giai đoạn phát triển (`src/`), cài đặt gói phụ thuộc theo hướng dẫn cài đặt và khởi chạy bản demo cục bộ để kiểm thử và nghiệm thu.

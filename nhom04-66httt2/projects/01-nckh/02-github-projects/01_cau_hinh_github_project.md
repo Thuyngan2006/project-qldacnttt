@@ -74,15 +74,15 @@ Nhóm thiết lập các nhãn theo loại công việc, mức độ ưu tiên, 
 ```markdown
 ### (1) Mã WBS
 
-WBS-x.y.z - <Tên công gói việc>
+WBS-x.y.z - <Tên gói công việc>
 
 ### (2) Mô tả công việc
 
-<Mô WBS công cần dung hiện nội phạm theo thực tả từ vi việc và điển>
+<Mô tả nội dung công việc cần thực hiện theo Từ điển WBS và phạm vi đã thống nhất>
 
 ### (3) Sản phẩm đầu ra (Deliverable)
 
-<Tên / SP-0x báo cáo liệu mã mô-đun nguồn ra tài đầu>
+<Mã SP-0x - Tên tài liệu, báo cáo hoặc mô-đun đầu ra dự kiến>
 
 ### (4) Phụ thuộc công việc
 
@@ -93,3 +93,19 @@ Depends on #<id> (hoặc "Không có")
 - [ ] Tiêu chí nghiệm thu 1 đo lường và kiểm chứng được
 - [ ] Tiêu chí nghiệm thu 2 đo lường và kiểm chứng được
 ```
+
+---
+
+## 6. Ảnh chụp màn hình minh chứng 3 Views và quy trình kiểm duyệt Issue
+
+### 6.1. Khung nhìn `Table` (Nhóm theo Milestone)
+![Table View](images/table_view.png)
+
+### 6.2. Khung nhìn `Board` (Kanban theo cột Status)
+![Board View](images/board_view.png)
+
+### 6.3. Khung nhìn `Road Map` (Tiến độ theo Start Date – Target Date)
+![Roadmap View](images/roadmap_view.png)
+
+### 6.4. Mẫu kiểm duyệt vòng đời Issue (`In Review` / `Done`)
+![Issue Review Sample](images/issue_review_sample.png)
