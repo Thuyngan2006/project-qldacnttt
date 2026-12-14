@@ -25,7 +25,7 @@
 Toàn bộ hồ sơ quản lý dự án và mã nguồn (nếu có) phải được đặt trong thư mục nhóm theo cấu trúc khuyến nghị:
 
 ```text
-<ten-nhom>-<ten-lop>/
+nhom04-66httt2/
 ├── danhsachnhom.md              # Tệp tin thông tin nhóm này
 ├── README.md                    # (Tùy chọn) Tổng quan dự án và hướng dẫn xem tài liệu/chạy demo
 ├── docs/                        # Hồ sơ quản lý dự án và báo cáo đồ án
